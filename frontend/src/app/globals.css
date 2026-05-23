@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased font-sans overflow-x-hidden;
+  }
+}
+
+/* Glassmorphic card styling utilities */
+.glass-panel {
+  @apply bg-zinc-950/60 backdrop-blur-md border border-zinc-800/80 shadow-2xl;
+}
+
+.glass-panel-hover {
+  @apply hover:bg-zinc-900/60 hover:border-zinc-700/80 transition-all duration-300;
+}
+
+/* Dot grid mesh background */
+.mesh-grid {
+  background-image: radial-gradient(rgba(39, 39, 42, 0.4) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}

@@ -1,0 +1,27 @@
+# Dependency Directories
+node_modules/
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+
+# Local Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Build Outputs
+.next/
+dist/
+build/
+*.db
+
+# Docker Data Volume
+pgdata/
+
+# Editor / System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
